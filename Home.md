@@ -168,27 +168,26 @@ NFZ-6 - Sustav će omogućiti pristup podacima o klijentima samo ovlaštenim zap
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ## 5. SKICE ZASLONA
 ### 5.1. Skica zaslona za Prijavu u sustav
-<img width="975" height="627" alt="image" src="https://github.com/user-attachments/assets/5709606e-3a24-40e6-b7c2-b945eea5f7aa" />
+<img width="1400" height="900" alt="01_prijava" src="https://github.com/user-attachments/assets/f2744e32-c5f4-43e7-855b-f32f6e863c68" />
 
 ### 5.2. Skica zaslona za Početni zaslon sustava
-<img width="1448" height="1086" alt="početni zaslon" src="https://github.com/user-attachments/assets/2cbed6f0-df65-4df3-8b45-9874052a3988" />
+<img width="1400" height="900" alt="02_pocetni_zaslon" src="https://github.com/user-attachments/assets/8de64b2a-87d8-4fec-8339-86090ec6f805" />
 
 ### 5.3. Skica zaslona za Pregled turističkih tura
-<img width="975" height="627" alt="image" src="https://github.com/user-attachments/assets/d5cb0adc-a70f-447c-adaf-5c6519930c65" />
+<img width="1400" height="900" alt="03_pregled_tura" src="https://github.com/user-attachments/assets/26c5c7f8-1a49-450e-b7d8-1edfe79e8b57" />
 
 ### 5.4. Skica zaslona za Unos nove ture
-<img width="1448" height="1086" alt="unos nove ture" src="https://github.com/user-attachments/assets/9d527e1b-e00b-4fe8-9311-bd279f8f49a8" />
-
+<img width="1400" height="900" alt="04_unos_ture" src="https://github.com/user-attachments/assets/967ef0b0-79e6-4406-81fb-0e24946156a9" />
 
 ### 5.5. Skica zaslona za Pregled rezervacija
-<img width="1448" height="1086" alt="pregled rezervacija" src="https://github.com/user-attachments/assets/463e85d9-d641-4804-94bd-f711a80e0676" />
+<img width="1400" height="900" alt="06_pregled_rezervacija" src="https://github.com/user-attachments/assets/17eae2a8-0ed4-4f26-876c-4f0344646a17" />
 
 ### 5.6. Skica zaslona za Unos rezervacije
-<img width="1448" height="1086" alt="unos rezervacije" src="https://github.com/user-attachments/assets/010d41b8-30ea-44c5-9654-f0207b607515" />
+<img width="1400" height="900" alt="05_unos_rezervacije" src="https://github.com/user-attachments/assets/1bc8e98d-250c-4b76-a690-692883fff70c" />
 
 ### 5.7. Skica zaslona za Izvještaj i statistiku
-<img width="975" height="627" alt="image" src="https://github.com/user-attachments/assets/3a9421f6-3496-4be0-a4d9-b58b9244bb7b" />
+<img width="1400" height="900" alt="07_izvjestaji_statistika" src="https://github.com/user-attachments/assets/bbc50cc7-7e59-43f4-9c9d-5d1419c474e6" />
 
 ### 5.8. Skica zaslona za Izvještaj o prihodima
-<img width="1448" height="1086" alt="izvještaj o prihodima" src="https://github.com/user-attachments/assets/0fa879cb-8ec0-4048-b9fa-70ee6966f50d" />
+<img width="1448" height="1086" alt="izvještaj o prihodima" src="https://github.com/user-attachments/assets/31b7745d-a0df-46b0-a3e8-0dd66448a387" />
 
